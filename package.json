@@ -1,0 +1,25 @@
+{
+  "name": "employee-churn-prediction",
+  "version": "1.0.0",
+  "description": "Employee Churn Prediction System using Machine Learning (Node.js & JavaScript - No Python)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "keywords": [
+    "employee-churn",
+    "attrition-prediction",
+    "machine-learning",
+    "javascript-ml",
+    "nodejs",
+    "hr-analytics"
+  ],
+  "author": "HR Tech Solutions",
+  "license": "MIT",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.19.2",
+    "multer": "^1.4.5-lts.1"
+  }
+}

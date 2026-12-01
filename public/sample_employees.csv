@@ -1,0 +1,9 @@
+employeeName,age,department,jobRole,salary,totalWorkingYears,yearsAtCompany,overtime,jobSatisfaction,performanceRating,workLifeBalance,yearsSinceLastPromotion,distanceFromHome
+Vignesh Kumar,25,Sales,Sales Executive,3100,2,1,Yes,1,3,1,1,28
+Meena Sundaram,42,Research & Development,Manager,12500,18,10,No,4,4,3,2,3
+Rajesh Kannan,31,Research & Development,Software Engineer,6200,6,3,Yes,2,3,2,3,14
+Swetha Ravi,29,Human Resources,Human Resources,4200,4,2,No,3,3,3,1,8
+Arun Prasad,36,Sales,Sales Executive,4800,9,5,Yes,2,2,1,4,19
+Pooja Hegde,33,Research & Development,Research Scientist,8900,10,6,No,4,4,4,1,5
+Siddharth M,27,Research & Development,Laboratory Technician,3400,3,1,Yes,1,3,1,1,24
+Deepa Mohan,45,Human Resources,Manager,14200,20,12,No,4,4,3,3,6
